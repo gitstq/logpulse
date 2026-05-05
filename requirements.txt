@@ -1,0 +1,8 @@
+# LogPulse - Lightweight Terminal Log Intelligent Analysis Engine
+# No external dependencies required for core functionality
+# All features work with Python 3.8+ standard library
+
+# Optional development dependencies (not required for runtime):
+# pytest>=7.0.0  # for running tests
+# black>=23.0.0  # for code formatting
+# mypy>=1.0.0   # for type checking
